@@ -1,7 +1,6 @@
 # 🤖 OBELIX — Warehouse Robot Navigation via Deep RL
-**CS780 Capstone · IIT Kanpur · Sunny Kumar (Roll: 231052)**
 
-> Built a blind warehouse robot that finds, attaches to, and pushes a moving target to the arena boundary — using only 18 binary sensor bits, zero coordinates, and no map. Evolved 18+ model variants across three difficulty levels to a final hybrid FSM + Deep RL agent. **Overall course rank: 6** (combining Codabench competition, report, and viva).
+> Built a blind warehouse robot that finds, attaches to, and pushes a moving target to the arena boundary — using only 18 binary sensor bits, zero coordinates, and no map. Evolved 18+ model variants across three difficulty levels to a final hybrid FSM + Deep RL agent.
 
 ---
 
@@ -101,15 +100,5 @@ Three fine-tuning attempts failed, each teaching something concrete:
 
 ## Stack
 `Python` · `PyTorch` · `NumPy` · `OpenCV` · Dueling Double DQN · Prioritized Experience Replay · 3-Step Returns · PPO · k=32 Frame Stacking · Potential-Based Reward Shaping · Curriculum Learning · Finite State Machine
-
----
-
-## Acknowledgements
-**Author:** Sunny Kumar · `sunnyk23@iitk.ac.in` · Roll No. 231052  
-**Course:** CS780 Machine Learning Capstone · IIT Kanpur  
-**Department:** Computer Science & Engineering  
-**Instructor:** Prof. Ashutosh Modi  
-**Platform:** Codabench · Username `s_231025`
-
 ---
 *All 18+ training scripts, reward-shaping designs, and architectural decisions were developed independently through direct observation of agent behaviour, training logs, and visualiser analysis.*
